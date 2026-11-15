@@ -3,7 +3,7 @@ from pathlib import Path
 import argparse, hashlib, json, os, shutil, subprocess, urllib.request, zipfile
 
 ROOT = Path(__file__).resolve().parent
-VERSION = '1.0.2'
+VERSION = '1.0.3'
 
 def sha(path): return hashlib.sha256(path.read_bytes()).hexdigest()
 

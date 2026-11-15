@@ -6,7 +6,8 @@
   "client": [
     "WorldCreationUiStateMixin",
     "CreateWorldScreenMixin",
-    "WorldTypeEntryMixin"
+    "WorldTypeEntryMixin",
+    "ExperimentalWorldBackupPromptMixin"
   ],
   "injectors": {
     "defaultRequire": 1

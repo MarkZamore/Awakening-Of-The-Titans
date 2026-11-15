@@ -29,7 +29,7 @@
     "mods/almanac-fabric-1.21.1-1.26.10.3.jar": "02c31b16690284cf9e9e107645dfcf7b9467b69fb4cefbe54d3cac30c8cc3aae",
     "mods/AmbientSounds_FABRIC_v6.3.11_mc1.21.1.jar": "8ddd5faafa0a66edb2f52205eaaa1a21332719c5b98ce6851a756f6b6856fba8",
     "mods/aot-camera-roll-1.0.2.jar": "b9e48181830bb6eb95302223cca7a2590ac66831eac3497704faa11c1fc50fbe",
-    "mods/aot-world-type-lock-1.0.2.jar": "af418ee72bf91f46af654d34cc3f4e7a3d0dc723c178aaceaf1daa2339117f02",
+    "mods/aot-world-type-lock-1.0.3.jar": "5a513ef8aa6451257d78819da72f2501a57da7df41c2e93df8bfff24578c8751",
     "mods/appleskin-fabric-mc1.21-3.0.6.jar": "9a19cec1294b1bc708392a08e6926dcb85d7378ec5ad909a4b6fcb8bc3bfeaa2",
     "mods/architectury-13.0.11-fabric.jar": "ab17d5c7d8d8c93cc713437ed426f0ff0d6f802a48fff0c579a9bd3aaa833efd",
     "mods/BadOptimizations-2.4.1-1.21.1.jar": "22e2467892d3706f43d1cf2aa637785bb8601c20b0098a82ab956e6a8fc4d2ba",
@@ -162,7 +162,7 @@
     {
       "id": "aot_world_type_lock",
       "name": "Attack on Titan World Type Lock",
-      "version": "1.0.2"
+      "version": "1.0.3"
     },
     {
       "id": "apollib",

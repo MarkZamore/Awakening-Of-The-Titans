@@ -22,7 +22,7 @@ jobs:
       - name: Restore exact derivative with mandatory overlay
         run: python -B tools/restore_distribution.py --pack .
       - name: Reproduce the pinned helper
-        run: python -B tools/world-type-lock/build_helper.py --output artifacts/world-type-lock --jdk "$JAVA_HOME" --verify-installed mods/aot-world-type-lock-1.0.2.jar
+        run: python -B tools/world-type-lock/build_helper.py --output artifacts/world-type-lock --jdk "$JAVA_HOME" --verify-installed mods/aot-world-type-lock-1.0.3.jar
       - name: Validate source and tests
         run: |
           python -B -m unittest discover -s tools -p 'test_*.py'

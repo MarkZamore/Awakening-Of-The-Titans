@@ -3,6 +3,7 @@ package dev.lanminecraft.aotlock.test;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import java.io.InputStream;
+import java.lang.reflect.InvocationTargetException;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -62,6 +63,7 @@ public final class MixinTransformTest {
         List<String> report = new ArrayList<>();
         auditConstructorPhaseGuard(report);
         auditSafeRespawn(transformer, output, report);
+        auditExperimentalBackupPrompt(transformer, report);
         for (Target target : TARGETS) {
             byte[] original = bytes(target.name());
             if (!hash(original).equals(target.sha256()))
@@ -77,12 +79,48 @@ public final class MixinTransformTest {
             Files.write(output.resolve(target.name().substring(target.name().lastIndexOf('.') + 1) + ".class"), transformed);
             report.add(target.name() + " original=" + hash(original) + " transformed=" + hash(transformed));
         }
-        report.add("PASS: real installed Mixin transformed the four exact Fabric1.21.1 targets. This is offline hook placement proof, not a client startup/world-entry PASS.");
+        report.add("PASS: real installed Mixin transformed five Fabric 1.21.1 targets. No full client or world launch.");
         Files.writeString(output.resolve("mixin-transform-report.txt"), String.join("\n", report) + "\n",
                 StandardCharsets.UTF_8);
         report.forEach(System.out::println);
     }
 
+
+    private static void auditExperimentalBackupPrompt(IMixinTransformer transformer, List<String> report) throws Exception {
+        String name = "net.minecraft.class_7196";
+        byte[] original = bytes(name);
+        byte[] transformed = transformer.transformClassBytes(name, name, original);
+        Class<?> storage = new ClassLoader(MixinTransformTest.class.getClassLoader()) {
+            Class<?> define() {
+                return defineClass(name, transformed, 0, transformed.length);
+            }
+        }.define();
+        var clientType = Class.forName("net.minecraft.class_310", false, storage.getClassLoader());
+        var storageType = Class.forName("net.minecraft.class_32", false, storage.getClassLoader());
+        var sessionType = Class.forName("net.minecraft.class_32$class_5143", false, storage.getClassLoader());
+        Object loader = storage.getConstructor(clientType, storageType).newInstance(null, null);
+        var prompt = storage.getDeclaredMethod("method_41898", sessionType, boolean.class, Runnable.class, Runnable.class);
+        prompt.setAccessible(true);
+
+        var continuations = new java.util.concurrent.atomic.AtomicInteger();
+        Runnable proceed = () -> continuations.incrementAndGet();
+        Runnable cancel = () -> { throw new AssertionError("Unexpected cancel callback"); };
+        prompt.invoke(loader, null, false, proceed, cancel);
+        if (continuations.get() != 1)
+            throw new AssertionError("Experimental world must continue exactly once");
+
+        // No Minecraft client is attached, so reaching the native setScreen call throws.
+        try {
+            prompt.invoke(loader, null, true, proceed, cancel);
+            throw new AssertionError("Customized-world prompt was bypassed");
+        } catch (InvocationTargetException ex) {
+            if (!(ex.getCause() instanceof NullPointerException)
+                    || !ex.getCause().getStackTrace()[0].getMethodName().equals("method_41898")) throw ex;
+        }
+        if (continuations.get() != 1)
+            throw new AssertionError("Customized-world prompt unexpectedly ran the continue callback");
+        report.add("Integrated world loader: experimental continues once, customized still reaches native prompt; original=" + hash(original));
+    }
 
     private static void auditSafeRespawn(IMixinTransformer transformer, Path output, List<String> report) throws Exception {
         String name="net.minecraft.class_3222";
@@ -231,9 +269,9 @@ public final class MixinTransformTest {
             throw new AssertionError("Client targets must not be in common/server mixin list");
         List<String> names = new ArrayList<>();
         value.getAsJsonArray("client").forEach(item -> names.add(item.getAsString()));
-        if (!names.containsAll(List.of("WorldCreationUiStateMixin", "CreateWorldScreenMixin", "WorldTypeEntryMixin"))
-                || names.size() != 3)
-            throw new AssertionError("Expected exactly three client-only helper mixins");
+        if (!names.containsAll(List.of("WorldCreationUiStateMixin", "CreateWorldScreenMixin",
+                "WorldTypeEntryMixin", "ExperimentalWorldBackupPromptMixin")) || names.size() != 4)
+            throw new AssertionError("Unexpected client-only helper mixin list");
     }
 
     private static int lastReturn(MethodNode method, int opcode) {

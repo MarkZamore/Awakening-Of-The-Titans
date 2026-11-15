@@ -22,8 +22,8 @@
     "schemaVersion": 1,
     "packId": "attack-on-titan",
     "upstreamLockSha256": "09947fe917f6128ba44a14bebd1f7f22cb555dba6db62a7d39427d8908745303",
-    "overlaySha256": "c7b1e663212829f89a0ada735d87eda5689d43659ec818e0cb124faa7820de3e",
-    "inventorySha256": "313b036ed8df1c2382168aa60d66adc4f7886ecab5db95b194ba683ddbe06e93",
+    "overlaySha256": "12dc64e5d93c56c5db0c8c6ee06fed74ec45ec52249077568e004e9b99517b6c",
+    "inventorySha256": "5b37554edc23fe8f3f532421ed7706ddf01c5d6abc39970d9edf09b8c93aa3a2",
     "operations": [
       {
         "path": "config/fancymenu/customization/spawn_layout.txt",
@@ -46,9 +46,9 @@
         "sizeBytes": 287
       },
       {
-        "path": "mods/aot-world-type-lock-1.0.2.jar",
-        "sha256": "af418ee72bf91f46af654d34cc3f4e7a3d0dc723c178aaceaf1daa2339117f02",
-        "sizeBytes": 36159
+        "path": "mods/aot-world-type-lock-1.0.3.jar",
+        "sha256": "5a513ef8aa6451257d78819da72f2501a57da7df41c2e93df8bfff24578c8751",
+        "sizeBytes": 37574
       },
       {
         "path": "config/log4j2.xml",
@@ -2524,9 +2524,9 @@
       "sha256": "b9e48181830bb6eb95302223cca7a2590ac66831eac3497704faa11c1fc50fbe"
     },
     {
-      "path": "mods/aot-world-type-lock-1.0.2.jar",
-      "sizeBytes": 36159,
-      "sha256": "af418ee72bf91f46af654d34cc3f4e7a3d0dc723c178aaceaf1daa2339117f02"
+      "path": "mods/aot-world-type-lock-1.0.3.jar",
+      "sizeBytes": 37574,
+      "sha256": "5a513ef8aa6451257d78819da72f2501a57da7df41c2e93df8bfff24578c8751"
     },
     {
       "path": "mods/appleskin-fabric-mc1.21-3.0.6.jar",
@@ -3007,8 +3007,8 @@
     },
     {
       "path": "README.md",
-      "sizeBytes": 17556,
-      "sha256": "82731d6d6278c76325584771b8503440d19344f82b1a5c7a1c7b7de7acd9459a"
+      "sizeBytes": 17890,
+      "sha256": "6a82fb04b7285b5511fb2b01ea36f6514a989ea75070cde7b36c1a16ccafffd3"
     },
     {
       "path": "SAFETY.md",
@@ -3017,8 +3017,8 @@
     },
     {
       "path": "TESTING-STATUS.md",
-      "sizeBytes": 19268,
-      "sha256": "40e99274709d245538c5f61dd19e23601dec0ee89c2f07208851054606b754ee"
+      "sizeBytes": 20219,
+      "sha256": "3bfc06229071efed751eb043ea50891ce38c9ff6eb7d454d0b93fb3d11d7eee3"
     },
     {
       "path": "library/README.md",
@@ -3033,7 +3033,7 @@
     {
       "path": "library/loaded-mods.json",
       "sizeBytes": 42673,
-      "sha256": "cf8ad3486e4427f4112f24f028b84596b1f2bc05647b7864b4fbf8fdb3f789f3"
+      "sha256": "ebc2fafd6195944266c8a6140602f169e60758d1208d78e3b73d6e823457668d"
     },
     {
       "path": "library/mod-pages.json",
@@ -3127,8 +3127,8 @@
     },
     {
       "path": "tools/public-server-policy.json",
-      "sizeBytes": 744,
-      "sha256": "71415f9894a11cad8d652ad18e5cc7b52919f854423a1b5e2231e37c8c06b4b7"
+      "sizeBytes": 1228,
+      "sha256": "21e18d0f821b171725c15a3e73efcd1d24f27d711ef124fc97e0a10fb0559b08"
     },
     {
       "path": "tools/public_server_policy.py",

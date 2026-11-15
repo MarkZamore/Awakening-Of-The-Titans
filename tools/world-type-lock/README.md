@@ -24,6 +24,12 @@ The second exact factory is `com.cinemamod.mcef.CefUtil.<clinit>()V`, which stil
 
 Use `--mcef-jar PATH_TO_LOCKED_MCEF_JAR` with the native build audit. That test first applies the author's actual CefDownloadMixin to real native ClientPackSource, then executes the production factory patch and verifies both factories plus unchanged surrounding methods. This offline proof does not establish plugin ordering, full CEF initialization or retained caches across prepare/relaunch; those require the final loaded-client fixture.
 
+## Experimental-world backup prompt in 1.0.3
+
+The client mixin calls the native continue callback only when `IntegratedServerLoader.method_41898` selects `selectWorld.backupQuestion.experimental`. The separate customized-world, version, and world-creation prompts keep their native paths. The hook touches no save data, changes no world lifecycle or generator, and adds no keybindings, network code, or server entry points.
+
+The native audit executes both branches of the real transformed 1.21.1 method with recorded callbacks and no attached client. The experimental branch calls continue once. The customized branch reaches the original code that opens the dialog. No full world load is claimed by this test.
+
 ## Rebuild
 
 Use JDK 25.0.2 to compile Java 21 bytecode. Dependencies and their SHA256 values are in `build-dependencies.json`. Output must be under an ignored `artifacts` directory:
@@ -38,7 +44,7 @@ To audit exact native Minecraft bytecode and metadata, point `--native-shared` a
 python tools/world-type-lock/build_helper.py --output artifacts/world-type-lock --native-shared PATH_TO_SHARED --mcef-jar PATH_TO_LOCKED_MCEF_JAR
 ```
 
-The native audit verifies official input hashes, uses pinned intermediary mappings/remapper, transforms four exact native classes with the actual Fabric 0.19.5 Mixin/ASM dependencies, and checks injection placement. It also parses `pack.mcmeta` with the real Minecraft serializer: resource format 34 with supported formats 34–48 also covers the 1.21.1 data format 48. The output ZIP uses sorted entries, fixed timestamps, permissions and stored compression for reproducible bytes. `--verify-installed PATH_TO_JAR` compares rebuilt and installed bytes without installing anything.
+The native audit verifies official input hashes, uses pinned intermediary mappings/remapper, transforms the native classes with the actual Fabric 0.19.5 Mixin/ASM dependencies, and checks injection placement. It also parses `pack.mcmeta` with the real Minecraft serializer. Resource format 34 with supported formats 34–48 also covers the 1.21.1 data format 48. The output ZIP uses sorted entries, fixed timestamps, permissions and stored compression for reproducible bytes. `--verify-installed PATH_TO_JAR` compares rebuilt and installed bytes without installing anything.
 
 ## Loaded-client audit
 
