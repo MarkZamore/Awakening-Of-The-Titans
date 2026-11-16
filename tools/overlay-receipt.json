@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "packId": "attack-on-titan",
   "upstreamLockSha256": "09947fe917f6128ba44a14bebd1f7f22cb555dba6db62a7d39427d8908745303",
-  "overlaySha256": "12dc64e5d93c56c5db0c8c6ee06fed74ec45ec52249077568e004e9b99517b6c",
-  "inventorySha256": "5b37554edc23fe8f3f532421ed7706ddf01c5d6abc39970d9edf09b8c93aa3a2",
+  "overlaySha256": "bdae98d6c61168ec81130e90a2a15b5f936e9ed3f7ec545f350d2003980f3d0e",
+  "inventorySha256": "2853acf7b80662375bf45802627eb4d23b023041f323924867124c05bb68defb",
   "operations": [
     {
       "path": "config/fancymenu/customization/spawn_layout.txt",
@@ -47,8 +47,8 @@
     },
     {
       "path": "config/yosbr/options.txt",
-      "sha256": "ac54b2c582393436b6dec66bb327fc04dfdaee1d5b8acceb4c16aa4645ffe1fe",
-      "sizeBytes": 639
+      "sha256": "0b6c440261ec5f2e88760896e92540557688b1bc0bcf56016f7dad7023056cc2",
+      "sizeBytes": 667
     },
     {
       "path": "launcher/controls-preset.txt",
@@ -57,8 +57,8 @@
     },
     {
       "path": "configureddefaults/options.txt",
-      "sha256": "ac54b2c582393436b6dec66bb327fc04dfdaee1d5b8acceb4c16aa4645ffe1fe",
-      "sizeBytes": 639
+      "sha256": "0b6c440261ec5f2e88760896e92540557688b1bc0bcf56016f7dad7023056cc2",
+      "sizeBytes": 667
     },
     {
       "path": "launcher/runtime-libraries.json",

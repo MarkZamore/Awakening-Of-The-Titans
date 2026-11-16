@@ -109,11 +109,11 @@
       "operation": "add",
       "path": "config/yosbr/options.txt",
       "source": "tools/overlay/config/yosbr/options.txt",
-      "sizeBytes": 639,
-      "sha256": "ac54b2c582393436b6dec66bb327fc04dfdaee1d5b8acceb4c16aa4645ffe1fe",
+      "sizeBytes": 667,
+      "sha256": "0b6c440261ec5f2e88760896e92540557688b1bc0bcf56016f7dad7023056cc2",
       "authorOptionsProjection": "resource-packs-only",
       "upstreamOptionsSha256": "ba2a6ead2141e6b44fac3ade8be203020b9cda98bfcb900b0ee4600259278cc6",
-      "reason": "First-launch defaults contain only the exact authored resource-pack lists/order, with no personal rendering or other options."
+      "reason": "Seed the exact authored resource-pack lists and the native skipMultiplayerWarning preference on profiles without options.txt."
     },
     {
       "operation": "add",
@@ -127,11 +127,11 @@
       "operation": "add",
       "path": "configureddefaults/options.txt",
       "source": "tools/overlay/config/yosbr/options.txt",
-      "sizeBytes": 639,
-      "sha256": "ac54b2c582393436b6dec66bb327fc04dfdaee1d5b8acceb4c16aa4645ffe1fe",
+      "sizeBytes": 667,
+      "sha256": "0b6c440261ec5f2e88760896e92540557688b1bc0bcf56016f7dad7023056cc2",
       "authorOptionsProjection": "resource-packs-only",
       "upstreamOptionsSha256": "ba2a6ead2141e6b44fac3ade8be203020b9cda98bfcb900b0ee4600259278cc6",
-      "reason": "Supply only the exact YOSBR resource-pack selection when the launcher first creates options during a confirmed preset application."
+      "reason": "Supply the same defaults as YOSBR when a confirmed controls preset first creates options.txt."
     },
     {
       "operation": "add",

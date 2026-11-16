@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "policy": "steam-only-automatic-server-list-v1",
-  "reviewedInventorySha256": "430c2fd27ea9f157de85faaac07eb47a27481143f6069c6110d91cedecc8799d",
+  "reviewedInventorySha256": "c750d932b7ba05285028a74eab7ad110e96ed9bf0794a77349749efb6697944d",
   "reviewedManifestRevision": "fc1eb01aaff0ae65ba3acdc50d0745e2e4896a2b",
   "reviewedManifestSha256": "1df83d666cf5a54b4cc5be747ddf7f55551c12a53a7715e6eee3e6e711f14800",
   "scope": "Mandatory full-delivery drift guard supplements the exact FancyMenu overlay. Current public config/launcher archives independently verified; only the server shortcut and pack-owned declaration changed.",
@@ -11,5 +11,14 @@
     "previousSha256": "af418ee72bf91f46af654d34cc3f4e7a3d0dc723c178aaceaf1daa2339117f02",
     "sha256": "5a513ef8aa6451257d78819da72f2501a57da7df41c2e93df8bfff24578c8751",
     "scope": "Client-only experimental world backup dialog. Compared all JAR entries. The sole added class runs the existing continuation and has no networking, server seeds or menu code. Both branches executed with the transformed Minecraft 1.21.1 code under Temurin 21.0.12.1."
+  },
+  "reviewedOptionsDelta": {
+    "paths": [
+      "config/yosbr/options.txt",
+      "configureddefaults/options.txt"
+    ],
+    "previousSha256": "ac54b2c582393436b6dec66bb327fc04dfdaee1d5b8acceb4c16aa4645ffe1fe",
+    "sha256": "0b6c440261ec5f2e88760896e92540557688b1bc0bcf56016f7dad7023056cc2",
+    "scope": "Both shipped initialization templates append only the stock client option skipMultiplayerWarning:true. No change to mods, server lists, network logic, menus, or resource choices."
   }
 }

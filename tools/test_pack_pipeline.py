@@ -78,7 +78,7 @@ class PipelineTests(unittest.TestCase):
             operations.append(dict(operation='add', path=path, source=source_path,
                                    reason='Fixture overlay', **p.fingerprint(self.source/source_path), **extra))
 
-        projection = b'resourcePacks:["vanilla"]\n'
+        projection = b'resourcePacks:["vanilla"]\nskipMultiplayerWarning:true\n'
         binding = dict(authorOptionsProjection='resource-packs-only',
                        upstreamOptionsSha256=p.digest(self.base/'options.txt'))
         add('mods/yosbr.jar', jar('yosbr'), modIds=['yosbr'])

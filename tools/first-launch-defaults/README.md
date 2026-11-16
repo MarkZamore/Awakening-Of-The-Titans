@@ -4,7 +4,11 @@ The original author options file also contains personal graphics/language/key
 settings, so that file is not shipped as a root options.txt. Its selected resource
 packs must still survive on a genuinely new profile. Only resourcePacks and
 incompatibleResourcePacks are projected, byte-preserving their JSON values and
-order, to config/yosbr/options.txt. Excalibur is present in the archive but is not
+order, to config/yosbr/options.txt. The pack also supplies Minecraft 1.21.1's
+`skipMultiplayerWarning:true` in both this file and the first-use controls template.
+It only skips the third-party server notice for profiles initialized from those
+defaults. Existing options and native account and connection checks retain their
+behavior. Excalibur is present in the archive but is not
 selected by the author and is not added to this selection.
 
 Existing OpenLoader 21.1.5 was inspected first. Its config exposes pack discovery
@@ -31,12 +35,12 @@ dependency; no BASE JAR is replaced and no terrain Safety change is required.
 The launcher only delivers the mod and template. It never writes personal
 options. Only the template path is pack-owned; root options.txt is never owned.
 All existing options bytes, including resource choices and graphics settings,
-take precedence. Newly initialized profiles receive the author's selected packs;
-Minecraft supplies the ordinary defaults for every other unspecified option.
+take precedence. Newly initialized profiles receive the selected packs and the
+multiplayer warning preference. The game supplies its defaults for unspecified options.
 
 The overlay binds this projection to the original options SHA256. Updating the
-author through update_upstream.py re-extracts only these two fields and updates
-the binding. Extra defaults such as fov, render/simulation distance, language or
+author through update_upstream.py re-extracts the two resource-pack fields, retains
+the pack's multiplayer default, and updates the binding. Extra defaults such as fov, render/simulation distance, language or
 key assignments are rejected. The native mod pin survives the author update;
 an author introducing the same mod ID requires explicit conflict review.
 

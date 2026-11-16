@@ -22,8 +22,8 @@
     "schemaVersion": 1,
     "packId": "attack-on-titan",
     "upstreamLockSha256": "09947fe917f6128ba44a14bebd1f7f22cb555dba6db62a7d39427d8908745303",
-    "overlaySha256": "12dc64e5d93c56c5db0c8c6ee06fed74ec45ec52249077568e004e9b99517b6c",
-    "inventorySha256": "5b37554edc23fe8f3f532421ed7706ddf01c5d6abc39970d9edf09b8c93aa3a2",
+    "overlaySha256": "bdae98d6c61168ec81130e90a2a15b5f936e9ed3f7ec545f350d2003980f3d0e",
+    "inventorySha256": "2853acf7b80662375bf45802627eb4d23b023041f323924867124c05bb68defb",
     "operations": [
       {
         "path": "config/fancymenu/customization/spawn_layout.txt",
@@ -67,8 +67,8 @@
       },
       {
         "path": "config/yosbr/options.txt",
-        "sha256": "ac54b2c582393436b6dec66bb327fc04dfdaee1d5b8acceb4c16aa4645ffe1fe",
-        "sizeBytes": 639
+        "sha256": "0b6c440261ec5f2e88760896e92540557688b1bc0bcf56016f7dad7023056cc2",
+        "sizeBytes": 667
       },
       {
         "path": "launcher/controls-preset.txt",
@@ -77,8 +77,8 @@
       },
       {
         "path": "configureddefaults/options.txt",
-        "sha256": "ac54b2c582393436b6dec66bb327fc04dfdaee1d5b8acceb4c16aa4645ffe1fe",
-        "sizeBytes": 639
+        "sha256": "0b6c440261ec5f2e88760896e92540557688b1bc0bcf56016f7dad7023056cc2",
+        "sizeBytes": 667
       },
       {
         "path": "launcher/runtime-libraries.json",
@@ -2350,13 +2350,13 @@
     },
     {
       "path": "config/yosbr/options.txt",
-      "sizeBytes": 639,
-      "sha256": "ac54b2c582393436b6dec66bb327fc04dfdaee1d5b8acceb4c16aa4645ffe1fe"
+      "sizeBytes": 667,
+      "sha256": "0b6c440261ec5f2e88760896e92540557688b1bc0bcf56016f7dad7023056cc2"
     },
     {
       "path": "configureddefaults/options.txt",
-      "sizeBytes": 639,
-      "sha256": "ac54b2c582393436b6dec66bb327fc04dfdaee1d5b8acceb4c16aa4645ffe1fe"
+      "sizeBytes": 667,
+      "sha256": "0b6c440261ec5f2e88760896e92540557688b1bc0bcf56016f7dad7023056cc2"
     },
     {
       "path": "launcher/controls-preset.txt",
@@ -3002,13 +3002,13 @@
   "supportFiles": [
     {
       "path": "AGENTS.md",
-      "sizeBytes": 12969,
-      "sha256": "5fb17a06788a93a86d9a15c55af50f4e28275e330e01f8229f0cb914908bbe94"
+      "sizeBytes": 12838,
+      "sha256": "77817a11ccd95da2a6bec8e50bc5079e32a17888d8499cf86b781504c8b33524"
     },
     {
       "path": "README.md",
-      "sizeBytes": 17890,
-      "sha256": "6a82fb04b7285b5511fb2b01ea36f6514a989ea75070cde7b36c1a16ccafffd3"
+      "sizeBytes": 17705,
+      "sha256": "cc76598a319b720a436b62cbb7e1092e90b56ebc1e1657fbcf55ca9806cc4731"
     },
     {
       "path": "SAFETY.md",
@@ -3017,8 +3017,8 @@
     },
     {
       "path": "TESTING-STATUS.md",
-      "sizeBytes": 20219,
-      "sha256": "3bfc06229071efed751eb043ea50891ce38c9ff6eb7d454d0b93fb3d11d7eee3"
+      "sizeBytes": 20950,
+      "sha256": "40614bca712d4ad336cb165c1ff679c204aa4fd2cfeb2061ee5614d287edf22b"
     },
     {
       "path": "library/README.md",
@@ -3052,8 +3052,8 @@
     },
     {
       "path": "tools/first-launch-defaults/README.md",
-      "sizeBytes": 3532,
-      "sha256": "693926c854fb598a3583b03fad8c7d1b38ebf1dd164b2d57a7f7ed3eff3c2b1f"
+      "sizeBytes": 3887,
+      "sha256": "05ec6284af29e388f200d722c0a40d03ca2000aa936a9989ef293718af12bc95"
     },
     {
       "path": "tools/first-launch-defaults/YosbrFileCopyProbe.java",
@@ -3127,8 +3127,8 @@
     },
     {
       "path": "tools/public-server-policy.json",
-      "sizeBytes": 1228,
-      "sha256": "21e18d0f821b171725c15a3e73efcd1d24f27d711ef124fc97e0a10fb0559b08"
+      "sizeBytes": 1722,
+      "sha256": "46d47a5fcd3923d995a75dd2632b68661c0c817c87c6a0478115d5ef3f58762e"
     },
     {
       "path": "tools/public_server_policy.py",
@@ -3137,8 +3137,8 @@
     },
     {
       "path": "tools/resource_defaults.py",
-      "sizeBytes": 1857,
-      "sha256": "73e7b65dffbfdb8d37a6194b5e6490f7785e2a8d5a62d7f79ae056f73f54380a"
+      "sizeBytes": 1816,
+      "sha256": "f80789b0061e3207952bbd0eec8f18bf5b5fe37627df48a427b8b31bfe6528d7"
     },
     {
       "path": "tools/server-menu-policy-proof.json",

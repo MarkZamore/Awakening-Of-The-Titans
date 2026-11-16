@@ -1,7 +1,7 @@
-"""Project only the author's two resource-pack options into native YOSBR defaults."""
+"""Seed the author's resource-pack choices and the pack's multiplayer warning preference."""
 import json
-from pathlib import Path
 KEYS=('resourcePacks','incompatibleResourcePacks')
+MULTIPLAYER_DEFAULT='skipMultiplayerWarning:true'
 def project(raw):
     lines={}
     for line in raw.decode('utf-8-sig').splitlines():
@@ -12,10 +12,11 @@ def project(raw):
             if not isinstance(parsed,list) or any(not isinstance(item,str) for item in parsed):raise ValueError('Resource defaults must be string arrays')
             lines[key]=key+':'+value
     if 'resourcePacks' not in lines:raise ValueError('Author resourcePacks option is missing')
-    return ('\n'.join(lines[key] for key in KEYS if key in lines)+'\n').encode('utf-8')
+    selected=[lines[key] for key in KEYS if key in lines]
+    return ('\n'.join([*selected,MULTIPLAYER_DEFAULT])+'\n').encode('utf-8')
 def validate(raw):
-    text=raw.decode('utf-8-sig');keys=[line.partition(':')[0] for line in text.splitlines()]
-    if not keys or set(keys)-set(KEYS) or len(keys)!=len(set(keys)) or project(raw)!=raw:raise ValueError('Defaults must contain only the two resource-pack options')
+    if project(raw)!=raw:
+        raise ValueError('Defaults must contain only the resource-pack choices and skipMultiplayerWarning:true')
 def rebind(source,baseline,upstream,overlay,api):
     operations=[op for op in overlay['operations'] if op.get('authorOptionsProjection')=='resource-packs-only']
     if not operations:return
