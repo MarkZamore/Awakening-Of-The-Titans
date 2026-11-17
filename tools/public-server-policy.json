@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "policy": "steam-only-automatic-server-list-v1",
-  "reviewedInventorySha256": "c750d932b7ba05285028a74eab7ad110e96ed9bf0794a77349749efb6697944d",
+  "reviewedInventorySha256": "8e934837041b4c1f0eee1d36c797fdfce6bf6f753361afbc8d75ee59930b1a73",
   "reviewedManifestRevision": "fc1eb01aaff0ae65ba3acdc50d0745e2e4896a2b",
   "reviewedManifestSha256": "1df83d666cf5a54b4cc5be747ddf7f55551c12a53a7715e6eee3e6e711f14800",
   "scope": "Mandatory full-delivery drift guard supplements the exact FancyMenu overlay. Current public config/launcher archives independently verified; only the server shortcut and pack-owned declaration changed.",
@@ -20,5 +20,6 @@
     "previousSha256": "ac54b2c582393436b6dec66bb327fc04dfdaee1d5b8acceb4c16aa4645ffe1fe",
     "sha256": "0b6c440261ec5f2e88760896e92540557688b1bc0bcf56016f7dad7023056cc2",
     "scope": "Both shipped initialization templates append only the stock client option skipMultiplayerWarning:true. No change to mods, server lists, network logic, menus, or resource choices."
-  }
+  },
+  "reviewUpdateReason": "Reviewed only the experimental confirmation agent and its JVM/ownership selector. The agent contains no server-list seeding or menu/network code. Every other delivered file hash is identical."
 }

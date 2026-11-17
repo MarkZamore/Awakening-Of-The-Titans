@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "policy": "skip-experimental-world-confirmation-v1",
+  "platform": {
+    "minecraftVersion": "1.21.1",
+    "loader": {
+      "type": "fabric",
+      "version": "0.19.5"
+    }
+  },
+  "files": {
+    "config/lanminecraft/experimental-world-confirmation.jar": {
+      "sizeBytes": 385299,
+      "sha256": "6db006392ebcfa6ce3cb5d21da8c8772eacfa388052e6e97bd5dd925734dd8bc"
+    },
+    "launcher/jvm-args.txt": {
+      "sizeBytes": 111,
+      "sha256": "6d1dd3ea430f376463bda0836f9b2cdcb5ee6d032c17b1fdf9100b647d5323d2"
+    },
+    "launcher/pack-owned.txt": {
+      "sizeBytes": 343,
+      "sha256": "76a7478ef1a46ae22aa0615e5a564140695437e3eb5e95384912b4c6ae086a15"
+    }
+  },
+  "sources": {
+    "launcher/jvm-args.txt": "tools/overlay/launcher/jvm-args.txt",
+    "launcher/pack-owned.txt": "tools/overlay/launcher/pack-owned.txt",
+    "config/lanminecraft/experimental-world-confirmation.jar": "tools/overlay/config/lanminecraft/experimental-world-confirmation.jar"
+  },
+  "reviewedPredecessor": {
+    "revision": "6ec49b18cdbbc90d7554d070786b4ccb1c180972",
+    "sha256": "35b7108dc6baaefc600c7582590948eca9bf2222cdba045173bed6df475d2395"
+  },
+  "nativeProof": "Mojang client bytecode 1.16.5, 1.18.2, 1.19.2, 1.20.1, 1.21.1, 26.3 analyzed with ASM BasicVerifier.",
+  "jvmProof": "Java 8, 21 and 25 -Xverify:all callback/lifecycle branch probes. Full modded clients and visual UI NOT RUN."
+}

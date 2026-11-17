@@ -59,8 +59,8 @@
       "operation": "add",
       "path": "launcher/pack-owned.txt",
       "source": "tools/overlay/launcher/pack-owned.txt",
-      "sizeBytes": 287,
-      "sha256": "014e314f811143f3dcd16f7f36dc9f67347fbed01040549e6db1f3dc70bf18df",
+      "sizeBytes": 343,
+      "sha256": "76a7478ef1a46ae22aa0615e5a564140695437e3eb5e95384912b4c6ae086a15",
       "reason": "Own fixed spawn/menu, bounded logging XML and the missing-file-only resource defaults template; never own personal root options.txt."
     },
     {
@@ -86,8 +86,8 @@
       "operation": "add",
       "path": "launcher/jvm-args.txt",
       "source": "tools/overlay/launcher/jvm-args.txt",
-      "sizeBytes": 44,
-      "sha256": "a1f3a734e672681e16e8db9a35ece57236720f99f95a85bac9eb2caac1e19d3c",
+      "sizeBytes": 111,
+      "sha256": "6d1dd3ea430f376463bda0836f9b2cdcb5ee6d032c17b1fdf9100b647d5323d2",
       "reason": "Pack-owned bounded native Fabric caught-network-exception diagnostics; preserve normal logging and reject packet DEBUG flood."
     },
     {
@@ -149,6 +149,14 @@
       "sha256": "28d47fddb1d9a86e242c4c7b848fcafb4c3646a20cfb2bb36585c6d04e872e39",
       "upstreamSha256": "08361028117663937520ae078318f55cecedd1628292af68c242d2eed443dae5",
       "reason": "Remove only the authored automatic public-server shortcut; retain normal multiplayer, Steam worlds and personal/manual server entries."
+    },
+    {
+      "operation": "add",
+      "path": "config/lanminecraft/experimental-world-confirmation.jar",
+      "source": "tools/overlay/config/lanminecraft/experimental-world-confirmation.jar",
+      "sizeBytes": 385299,
+      "sha256": "6db006392ebcfa6ce3cb5d21da8c8772eacfa388052e6e97bd5dd925734dd8bc",
+      "reason": "Pack-owned experimental world confirmation presentation policy."
     }
   ],
   "networkLogging": "fabric-1.21.1-caught-throwables",

@@ -57,5 +57,9 @@ def verify_staged(pack,out):
     require(sorted(covered)==sorted(expected) and len(covered)==len(set(covered)),'Every delivery file must be covered exactly once')
     pack_library.verify_library(out,manifest['library']);return {'status':'PASS','assetsVerified':len(manifest['assets'])}
 def main():
+    import runpy
+    from pathlib import Path as PolicyPath
+    policy_root = PolicyPath(__file__).resolve().parents[1]
+    runpy.run_path(str(policy_root / 'tools/experimental-warnings/policy.py'))['verify'](policy_root)
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--pack',required=True,type=Path);p.add_argument('--out',required=True,type=Path);p.add_argument('--revision',default=os.environ.get('GITHUB_SHA','local'));p.add_argument('--verify-only',action='store_true');a=p.parse_args();print(json.dumps(verify_staged(a.pack,a.out) if a.verify_only else generate(a.pack,a.out,a.revision),ensure_ascii=False,indent=2))
 if __name__=='__main__':main()
