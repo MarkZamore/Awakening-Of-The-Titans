@@ -65,11 +65,11 @@
     },
     {
       "operation": "add",
-      "path": "mods/aot-world-type-lock-1.0.3.jar",
-      "source": "tools/overlay/mods/aot-world-type-lock-1.0.3.jar",
-      "sizeBytes": 37574,
-      "sha256": "5a513ef8aa6451257d78819da72f2501a57da7df41c2e93df8bfff24578c8751",
-      "reason": "Restrict world creation, resolve native GlobalSpawn safe respawn at the exact validation site, and relocate exact MCEF native/browser cache roots outside mods while preserving official bootstrap/checksum guards; author JARs remain unchanged. Client-side continuation past the experimental backup prompt on reopen.",
+      "path": "mods/aot-world-type-lock-1.0.4.jar",
+      "source": "tools/overlay/mods/aot-world-type-lock-1.0.4.jar",
+      "sizeBytes": 42579,
+      "sha256": "41a9ee98884e07e7d426a0d5205e983bc23cb16cbe099ca64766e2dca85a81e8",
+      "reason": "Restrict world creation, resolve native GlobalSpawn safe respawn at the exact validation site, and relocate exact MCEF native/browser cache roots outside mods while preserving official bootstrap/checksum guards; author JARs remain unchanged. Client-side continuation past the experimental backup prompt on reopen. Recover an interrupted Windows x64 CEF download before the native downloader checks its cache.",
       "modIds": [
         "aot_world_type_lock"
       ]

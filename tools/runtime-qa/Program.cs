@@ -427,7 +427,9 @@ object? preparedNotice=null;
 GameNoticeOverlayService? noticeService=null;
 if(fixture.Mode=="integrated"){
     noticeService=new GameNoticeOverlayService(paths,launchLogger);
-    preparedNotice=typeof(GameNoticeOverlayService).GetMethod("PrepareSession",System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Instance)!.Invoke(noticeService,null);
+    var prepareNotice=typeof(GameNoticeOverlayService).GetMethod("PrepareSession",System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Instance)
+        ?? throw new MissingMethodException("Production PrepareSession is unavailable.");
+    preparedNotice=prepareNotice.Invoke(noticeService, prepareNotice.GetParameters().Length == 0 ? null : [false]);
 }
 using var noticeLifetime=preparedNotice as IDisposable;
 var arguments = new List<string>
@@ -494,6 +496,7 @@ if(fixture.Mode=="integrated"){
     {
         4 => common,
         5 when parameters[4].ParameterType == typeof(bool) => [..common, true],
+        5 when parameters[4].ParameterType == typeof(IReadOnlyList<string>) => [..common, Array.Empty<string>()],
         _ => throw new MissingMethodException("Unsupported production CompleteJvmArguments signature.")
     });
 }

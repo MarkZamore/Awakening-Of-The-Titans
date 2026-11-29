@@ -30,6 +30,12 @@ The client mixin calls the native continue callback only when `IntegratedServerL
 
 The native audit executes both branches of the real transformed 1.21.1 method with recorded callbacks and no attached client. The experimental branch calls continue once. The customized branch reaches the original code that opens the dialog. No full world load is claimed by this test.
 
+## Recovery after interrupted MCEF downloads in 1.0.4
+
+Before the native downloader examines its checksum file on Windows x64, the cache factory checks for a leftover download archive and verifies the presence and sizes of all 71 files in the shipped Java CEF bundle. The inventory comes from the publisher's archive for `a78e832f9f13c2c688caea3d04d8b84fcd238d94`, verified against SHA-256 `e98c385542620f31a594d6fc3c38ed6bca8a547e24ced982a1339bb3333668be`.
+
+MCEF 2.1.6 writes its checksum before downloading and extracting the archive. For an incomplete cache, the helper removes that one checksum so the original downloader retries on the same startup. MCEF still downloads and extracts its own binaries. Complete caches keep their checksum and the browser profile is outside the checked directory. The standard helper build tests a partial archive, a truncated resource, a missing DLL and a complete cache.
+
 ## Rebuild
 
 Use JDK 25.0.2 to compile Java 21 bytecode. Dependencies and their SHA256 values are in `build-dependencies.json`. Output must be under an ignored `artifacts` directory:

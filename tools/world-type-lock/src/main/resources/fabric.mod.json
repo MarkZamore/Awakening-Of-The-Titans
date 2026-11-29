@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "aot_world_type_lock",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "name": "Attack on Titan World Type Lock",
-  "description": "Restricts new worlds to native Paradis, resolves GlobalSpawn fallback safely, keeps MCEF caches in instance-owned storage, and skips the experimental backup prompt when reopening a world.",
+  "description": "Restricts new worlds to native Paradis, resolves GlobalSpawn fallback safely, recovers interrupted MCEF downloads, and skips the experimental backup prompt when reopening a world.",
   "authors": [
     "LANMinecraft"
   ],

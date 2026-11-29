@@ -16,6 +16,14 @@
       "version": "1.0.1",
       "replacedBy": "1.0.2",
       "reason": "MCEF stores bootstrap and browser caches inside managed mods; exact client-only native factory relocation preserves those caches across canonical pack synchronization."
+    },
+    {
+      "path": "mods/aot-world-type-lock-1.0.3.jar",
+      "sizeBytes": 37574,
+      "sha256": "5a513ef8aa6451257d78819da72f2501a57da7df41c2e93df8bfff24578c8751",
+      "version": "1.0.3",
+      "replacedBy": "1.0.4",
+      "reason": "Repair interrupted Windows MCEF downloads with a client-only cache check."
     }
   ],
   "baseJarReplacements": []

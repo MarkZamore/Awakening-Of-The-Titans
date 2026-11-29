@@ -3,7 +3,7 @@ from pathlib import Path
 import argparse, hashlib, json, os, shutil, subprocess, urllib.request, zipfile
 
 ROOT = Path(__file__).resolve().parent
-VERSION = '1.0.3'
+VERSION = '1.0.4'
 
 def sha(path): return hashlib.sha256(path.read_bytes()).hexdigest()
 
@@ -49,6 +49,10 @@ def main():
     mixin=dependencies[pins['compile'][0]['fileName']]
     compile_cp=os.pathsep.join(str(dependencies[p['fileName']]) for p in pins['compile'])
     run([javac,args_file(build/'compile.args',['--release','21','-g:none','-encoding','UTF-8','-proc:none','-cp',compile_cp,'-d',classes,*sorted((ROOT/'src/main/java').rglob('*.java'))])])
+    recovery_tests=build/'recovery-test-classes';recovery_tests.mkdir(exist_ok=True)
+    recovery_cp=os.pathsep.join(map(str,[classes,ROOT/'src/main/resources',compile_cp]))
+    run([javac,args_file(build/'recovery-test.args',['--release','21','-proc:none','-cp',recovery_cp,'-d',recovery_tests,*sorted((ROOT/'src/test/java').rglob('*.java'))])])
+    run([java,'-Duser.language=en','-cp',os.pathsep.join([str(recovery_tests),recovery_cp]),'dev.lanminecraft.aotlock.McefCacheRecoveryTest',build])
     entries={'META-INF/MANIFEST.MF':b'Manifest-Version: 1.0\r\n\r\n','META-INF/LICENSE':(ROOT/'LICENSE').read_bytes()}
     for folder in [classes,ROOT/'src/main/resources']:
         for path in sorted(folder.rglob('*')):
