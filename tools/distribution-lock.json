@@ -3061,6 +3061,11 @@
       "sha256": "4c6db36cdd92d8a6179d5da2b0dc85989cf42997bcf4cc6a02827c103fa3b3e6"
     },
     {
+      "path": "library/presentation.json",
+      "sizeBytes": 5473,
+      "sha256": "ccb045a5b4152eec8ec402fdbb647d92bc27ab0f2b1c3972f618056596a84e1f"
+    },
+    {
       "path": "library/preview.jpg",
       "sizeBytes": 443731,
       "sha256": "b21b341c46f98410ae670380f6313f45ae5010a85afc1ce667710f846d4c8c57"
@@ -3172,8 +3177,8 @@
     },
     {
       "path": "tools/verify_published.py",
-      "sizeBytes": 19161,
-      "sha256": "70838ed34afc820e9d8728303926f63dc6492171a5c3eaae7a18df511c72ff5e"
+      "sizeBytes": 19197,
+      "sha256": "30b40b85639d3095b6bf4c596732c812cca67ae7e91fac3974aece557b79c37e"
     }
   ]
 }

@@ -232,7 +232,7 @@ def verify_library_source(pack, out, descriptor, revision, loaded):
         wanted = json.loads(expected.read("library.json").decode("utf-8-sig"), object_pairs_hook=unique)
         check(document == wanted, "Published library metadata/pages/relations differ from canonical source")
         check(actual.read("preview.jpg") == expected.read("preview.jpg"), "Published preview differs from the source")
-        mods = document["mods"]
+        mods = document["mods"] + document.get("technicalMods", [])
         check(len({mod["id"] for mod in mods}) == len(mods) and sum(bool(mod["isLoadedMod"]) for mod in mods) == loaded,
               "Published library has duplicate mod IDs or the wrong loaded counter")
     return len(mods)
