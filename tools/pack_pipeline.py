@@ -15,7 +15,7 @@ ROOTS = ('mods','config','kubejs','scripts','defaultconfigs','data','datapacks',
 FORBIDDEN = {'saves','logs','screenshots','crash-reports','options.txt','servers.dat','usercache.json','usernamecache.json','launcher_profiles.json','server.properties','eula.txt'}
 HOSTS = {'edge.forgecdn.net','mediafilez.forgecdn.net','media.forgecdn.net','piston-data.mojang.com','piston-meta.mojang.com','launchermeta.mojang.com','launcher.mojang.com'}
 UA = 'LANMinecraft-AttackOnTitan-source-preparation/1'
-WITHDRAWN = {(1653965,8711093): {'id':8711093,'projectId':1653965,'fileName':'stronger-shifters-1.3.0.jar','fileLength':56780146,'gameVersions':['Fabric','1.21.1'],'sha256':'ef8c6749022a6e6d97a79143da0837ebccf20e4e88349f7f2110fcb5255a1e81'}}
+WITHDRAWN = {(1679630,9279697): {'id': 9279697, 'projectId': 1679630, 'fileName': '0.3-mc1.21.1fabric-3.4.3.3.jar', 'fileLength': 1197860, 'gameVersions': ['Client', 'Fabric', '1.21.1', 'Server', 'Quilt'], 'sha256': '5d14c53b710ac5f495d08d79d821f6902f72cbe34ef0581a75edd6a0ad8700f4'}, (1653965,8711093): {'id':8711093,'projectId':1653965,'fileName':'stronger-shifters-1.3.0.jar','fileLength':56780146,'gameVersions':['Fabric','1.21.1'],'sha256':'ef8c6749022a6e6d97a79143da0837ebccf20e4e88349f7f2110fcb5255a1e81'}}
 
 def require(ok, message):
     if not ok: raise ValueError(message)
@@ -141,7 +141,8 @@ def import_upstream(source,cache,archive_url,archive_sha,archive_size,project_id
                 with payload.open('rb') as f: require(hashlib.file_digest(f,algorithm).hexdigest().lower()==h['value'].lower(),'Official file digest mismatch')
         target=safe(source,rel);target.parent.mkdir(parents=True,exist_ok=True);require(not target.exists() or digest(target)==digest(payload),'Refusing changed author file: '+rel);shutil.copyfile(payload,target)
         result={'path':rel,**fingerprint(payload),'projectId':pid,'fileId':fid,'fileName':name,'required':row.get('required',True),'sourceUrl':address,'websiteUrl':page['websiteUrl'],'title':page['title'],'gameVersions':meta.get('gameVersions',[])}
-        if exception:result['metadataException']='Original author-manifest project/file; public metadata withdrawn. Exact official CDN payload SHA256 pinned independently; fabric.mod.json atakanshift version1.0.0 despite upstream filename1.3.0.'
+        if (pid,fid)==(1679630,9279697):result['metadataException']='Public metadata unavailable. Exact Parcool payload pinned by SHA256 from the 1.8.1 upstream lock for this project/file.'
+        elif exception:result['metadataException']='Original author-manifest project/file; public metadata withdrawn. Exact official CDN payload SHA256 pinned independently; fabric.mod.json atakanshift version1.0.0 despite upstream filename1.3.0.'
         return result
     files=[];errors=[]
     with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
