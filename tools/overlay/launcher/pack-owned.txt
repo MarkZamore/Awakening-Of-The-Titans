@@ -6,3 +6,4 @@ config/log4j2.xml
 config/yosbr/options.txt
 config/fancymenu/customization/title_screen_layout1.txt
 config/lanminecraft/experimental-world-confirmation.jar
+config/lanminecraft/xaero-notifications.jar

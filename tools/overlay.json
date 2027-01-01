@@ -59,8 +59,8 @@
       "operation": "add",
       "path": "launcher/pack-owned.txt",
       "source": "tools/overlay/launcher/pack-owned.txt",
-      "sizeBytes": 343,
-      "sha256": "76a7478ef1a46ae22aa0615e5a564140695437e3eb5e95384912b4c6ae086a15",
+      "sizeBytes": 387,
+      "sha256": "242b1f44dae98cc478680cf6df7b2972a556c5bea00805eec27ed6ad295b8796",
       "reason": "Own fixed spawn/menu, bounded logging XML and the missing-file-only resource defaults template; never own personal root options.txt."
     },
     {
@@ -86,8 +86,8 @@
       "operation": "add",
       "path": "launcher/jvm-args.txt",
       "source": "tools/overlay/launcher/jvm-args.txt",
-      "sizeBytes": 111,
-      "sha256": "6d1dd3ea430f376463bda0836f9b2cdcb5ee6d032c17b1fdf9100b647d5323d2",
+      "sizeBytes": 174,
+      "sha256": "3e8cf746411c47ce1da9715622a313275a1b3bfa759f18c272303550bd4a7be2",
       "reason": "Pack-owned bounded native Fabric caught-network-exception diagnostics; preserve normal logging and reject packet DEBUG flood."
     },
     {
@@ -157,6 +157,14 @@
       "sizeBytes": 385299,
       "sha256": "6db006392ebcfa6ce3cb5d21da8c8772eacfa388052e6e97bd5dd925734dd8bc",
       "reason": "Pack-owned experimental world confirmation presentation policy."
+    },
+    {
+      "path": "config/lanminecraft/xaero-notifications.jar",
+      "sizeBytes": 5177,
+      "sha256": "338dfa724aabb3032031716d34becc4858295b4f32fef35947c7cfd21942279f",
+      "operation": "add",
+      "source": "tools/overlay/config/lanminecraft/xaero-notifications.jar",
+      "reason": "Disable Xaero update prompts using the native preference."
     }
   ],
   "networkLogging": "fabric-1.21.1-caught-throwables",

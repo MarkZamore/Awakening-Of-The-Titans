@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "policy": "steam-only-automatic-server-list-v1",
-  "reviewedInventorySha256": "90544c1d02a76dff681aec8579e670d91fce2e87d7cc4ca3dbc802ccdaa98c0d",
+  "reviewedInventorySha256": "4ceedfaf335aa8c3caf36758a9231165a24f544ead85876cabe589d1d91fc293",
   "reviewedManifestRevision": "fc1eb01aaff0ae65ba3acdc50d0745e2e4896a2b",
   "reviewedManifestSha256": "1df83d666cf5a54b4cc5be747ddf7f55551c12a53a7715e6eee3e6e711f14800",
   "scope": "Mandatory full-delivery drift guard supplements the exact FancyMenu overlay. Current public config/launcher archives independently verified; only the server shortcut and pack-owned declaration changed.",
@@ -21,7 +21,7 @@
     "sha256": "0b6c440261ec5f2e88760896e92540557688b1bc0bcf56016f7dad7023056cc2",
     "scope": "Both shipped initialization templates append only the stock client option skipMultiplayerWarning:true. No change to mods, server lists, network logic, menus, or resource choices."
   },
-  "reviewUpdateReason": "Reviewed only the experimental confirmation agent and its JVM/ownership selector. The agent contains no server-list seeding or menu/network code. Every other delivered file hash is identical.",
+  "reviewUpdateReason": "Reviewed only the Xaero update notification agent and its JVM/ownership selector. The agent contains no server-list seeding or menu/network code. Every other delivered file hash is identical.",
   "reviewedMcefRecoveryDelta": {
     "previousSha256": "5a513ef8aa6451257d78819da72f2501a57da7df41c2e93df8bfff24578c8751",
     "sha256": "41a9ee98884e07e7d426a0d5205e983bc23cb16cbe099ca64766e2dca85a81e8",

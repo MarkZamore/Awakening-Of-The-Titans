@@ -14,12 +14,12 @@
       "sha256": "6db006392ebcfa6ce3cb5d21da8c8772eacfa388052e6e97bd5dd925734dd8bc"
     },
     "launcher/jvm-args.txt": {
-      "sizeBytes": 111,
-      "sha256": "6d1dd3ea430f376463bda0836f9b2cdcb5ee6d032c17b1fdf9100b647d5323d2"
+      "sizeBytes": 174,
+      "sha256": "3e8cf746411c47ce1da9715622a313275a1b3bfa759f18c272303550bd4a7be2"
     },
     "launcher/pack-owned.txt": {
-      "sizeBytes": 343,
-      "sha256": "76a7478ef1a46ae22aa0615e5a564140695437e3eb5e95384912b4c6ae086a15"
+      "sizeBytes": 387,
+      "sha256": "242b1f44dae98cc478680cf6df7b2972a556c5bea00805eec27ed6ad295b8796"
     }
   },
   "sources": {

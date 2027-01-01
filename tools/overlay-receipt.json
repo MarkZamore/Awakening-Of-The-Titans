@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "packId": "attack-on-titan",
   "upstreamLockSha256": "09947fe917f6128ba44a14bebd1f7f22cb555dba6db62a7d39427d8908745303",
-  "overlaySha256": "c912602a8c9ea00d23733cb89034703e735f808c145a2adb0eaa218003de244e",
-  "inventorySha256": "14cbf1ab36f91683834a986588a26410f787afe1fdf88f0f7047d6fb1f4461a8",
+  "overlaySha256": "bbe207c5e1788c3a41212a07b4b7ac4429d58601438069ca83df98aa73c71c6b",
+  "inventorySha256": "0968686cbbb5d6376f37f64316685daf33c76b8ac8ef2845fcdbe420da46ddf7",
   "operations": [
     {
       "path": "config/fancymenu/customization/spawn_layout.txt",
@@ -22,8 +22,8 @@
     },
     {
       "path": "launcher/pack-owned.txt",
-      "sha256": "76a7478ef1a46ae22aa0615e5a564140695437e3eb5e95384912b4c6ae086a15",
-      "sizeBytes": 343
+      "sha256": "242b1f44dae98cc478680cf6df7b2972a556c5bea00805eec27ed6ad295b8796",
+      "sizeBytes": 387
     },
     {
       "path": "mods/aot-world-type-lock-1.0.4.jar",
@@ -37,8 +37,8 @@
     },
     {
       "path": "launcher/jvm-args.txt",
-      "sha256": "6d1dd3ea430f376463bda0836f9b2cdcb5ee6d032c17b1fdf9100b647d5323d2",
-      "sizeBytes": 111
+      "sha256": "3e8cf746411c47ce1da9715622a313275a1b3bfa759f18c272303550bd4a7be2",
+      "sizeBytes": 174
     },
     {
       "path": "mods/yosbr-0.1.2.jar",
@@ -74,6 +74,11 @@
       "path": "config/lanminecraft/experimental-world-confirmation.jar",
       "sha256": "6db006392ebcfa6ce3cb5d21da8c8772eacfa388052e6e97bd5dd925734dd8bc",
       "sizeBytes": 385299
+    },
+    {
+      "path": "config/lanminecraft/xaero-notifications.jar",
+      "sha256": "338dfa724aabb3032031716d34becc4858295b4f32fef35947c7cfd21942279f",
+      "sizeBytes": 5177
     }
   ]
 }
