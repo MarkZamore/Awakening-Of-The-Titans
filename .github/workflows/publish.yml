@@ -75,3 +75,9 @@ jobs:
             [ -n "$name" ] || continue
             gh release delete-asset pack-latest "$name" --yes
           done < <(comm -23 artifacts/previous-assets.txt artifacts/wanted-assets.txt)
+
+  verify-catalog-preview:
+    needs: publish
+    permissions:
+      contents: read
+    uses: MarkZamore/LANMinecraft/.github/workflows/verify-pack-preview.yml@419115fcde79141fc20203957e192f8bc055d802
